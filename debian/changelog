@@ -1,11 +1,37 @@
-python-idna (3.6-2.1) unstable; urgency=high
+python-idna (3.10-1+deb13u1) trixie; urgency=medium
 
   * Non-maintainer upload.
-  * Fix CVE-2024-3651: Specially crafted inputs to idna.encode() can consume
-    significant resources, which may lead to denial of service.
-    (Closes: #1069127)
+  * CVE-2026-45409: DoS from specially crafted inputs (Closes: #1139164)
 
- -- Guilhem Moulin <guilhem@debian.org>  Thu, 30 May 2024 14:55:00 +0200
+ -- Adrian Bunk <bunk@debian.org>  Sat, 27 Jun 2026 20:30:37 +0300
+
+python-idna (3.10-1) unstable; urgency=medium
+
+  * Team upload.
+  * No-change rebuild for unstable.
+
+ -- Santiago Ruano Rincón <santiagorr@riseup.net>  Thu, 06 Feb 2025 10:51:11 -0300
+
+python-idna (3.10-1~exp1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream version 3.10
+  * Refresh debian/patches/fix-import.patch
+
+ -- Santiago Ruano Rincón <santiagorr@riseup.net>  Mon, 03 Feb 2025 12:35:40 -0300
+
+python-idna (3.8-2) unstable; urgency=medium
+
+  * Uploading to unstable.
+
+ -- Thomas Goirand <zigo@debian.org>  Thu, 19 Sep 2024 16:36:03 +0200
+
+python-idna (3.8-1) experimental; urgency=medium
+
+  * Switch d/watch to mode=git.
+  * New upstream release.
+
+ -- Thomas Goirand <zigo@debian.org>  Mon, 09 Sep 2024 10:14:54 +0200
 
 python-idna (3.6-2) unstable; urgency=medium
 
